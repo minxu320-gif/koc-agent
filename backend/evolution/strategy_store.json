@@ -1,0 +1,515 @@
+[
+  {
+    "user_id": "anonymous",
+    "strategy_id": "benefit_first",
+    "pattern": {
+      "hook_type": "benefit_hook",
+      "emotion": "desire",
+      "topic_category": "conversion"
+    },
+    "performance": {
+      "avg_score": 0.517966,
+      "success_rate": 0.285714
+    },
+    "value_estimate": 0.499094,
+    "avg_reward": 0.517966,
+    "trials": 56,
+    "success_count": 16,
+    "failure_count": 40,
+    "metadata": {
+      "route": "full"
+    },
+    "last_updated": "2026-05-04T18:29:57.462215+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "conflict_opening",
+    "pattern": {
+      "hook_type": "conflict_hook",
+      "emotion": "surprise",
+      "topic_category": "story"
+    },
+    "performance": {
+      "avg_score": 0.515749,
+      "success_rate": 0.327273
+    },
+    "value_estimate": 0.494904,
+    "avg_reward": 0.515749,
+    "trials": 55,
+    "success_count": 18,
+    "failure_count": 37,
+    "metadata": {
+      "route": "full"
+    },
+    "last_updated": "2026-05-04T18:29:38.888769+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "question_cta",
+    "pattern": {
+      "hook_type": "question_hook",
+      "emotion": "interaction",
+      "topic_category": "community"
+    },
+    "performance": {
+      "avg_score": 0.504575,
+      "success_rate": 0.326923
+    },
+    "value_estimate": 0.470564,
+    "avg_reward": 0.504575,
+    "trials": 52,
+    "success_count": 17,
+    "failure_count": 35,
+    "metadata": {
+      "route": "full"
+    },
+    "last_updated": "2026-05-04T18:29:38.893130+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "trend_hook",
+    "pattern": {
+      "hook_type": "trend_hook",
+      "emotion": "curiosity",
+      "topic_category": "trend"
+    },
+    "performance": {
+      "avg_score": 0.698375,
+      "success_rate": 1.0
+    },
+    "value_estimate": 0.529756,
+    "avg_reward": 0.698375,
+    "trials": 1,
+    "success_count": 1,
+    "failure_count": 0,
+    "metadata": {
+      "route": "full"
+    },
+    "last_updated": "2026-04-30T03:49:06.652935+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "mutant_conflict_opening_94081",
+    "pattern": {
+      "hook_type": "trend_hook",
+      "emotion": "interaction",
+      "topic_category": "problem_solving"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "content",
+      "mutation_of": "conflict_opening"
+    },
+    "last_updated": "2026-04-25T16:56:54.174329+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "mutant_conflict_opening_83610",
+    "pattern": {
+      "hook_type": "question_hook",
+      "emotion": "trust",
+      "topic_category": "problem_solving"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "content",
+      "mutation_of": "conflict_opening"
+    },
+    "last_updated": "2026-04-25T17:02:42.632711+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "insight_first",
+    "pattern": {
+      "hook_type": "data_hook",
+      "emotion": "trust",
+      "topic_category": "analysis"
+    },
+    "performance": {
+      "avg_score": 0.524473,
+      "success_rate": 0.363636
+    },
+    "value_estimate": 0.480527,
+    "avg_reward": 0.524473,
+    "trials": 11,
+    "success_count": 4,
+    "failure_count": 7,
+    "metadata": {
+      "route": "analysis"
+    },
+    "last_updated": "2026-04-29T18:02:02.298069+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "benchmark_focus",
+    "pattern": {
+      "hook_type": "comparison_hook",
+      "emotion": "confidence",
+      "topic_category": "analysis"
+    },
+    "performance": {
+      "avg_score": 0.3902,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.48353,
+    "avg_reward": 0.3902,
+    "trials": 1,
+    "success_count": 0,
+    "failure_count": 1,
+    "metadata": {
+      "route": "analysis"
+    },
+    "last_updated": "2026-04-29T18:01:12.318976+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "persona_focus",
+    "pattern": {
+      "hook_type": "persona_hook",
+      "emotion": "empathy",
+      "topic_category": "analysis"
+    },
+    "performance": {
+      "avg_score": 0.3902,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.469531,
+    "avg_reward": 0.3902,
+    "trials": 2,
+    "success_count": 0,
+    "failure_count": 2,
+    "metadata": {
+      "route": "analysis"
+    },
+    "last_updated": "2026-04-29T18:01:12.323817+00:00"
+  },
+  {
+    "user_id": "full_check",
+    "strategy_id": "insight_first",
+    "pattern": {
+      "hook_type": "data_hook",
+      "emotion": "trust",
+      "topic_category": "analysis"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "analysis"
+    },
+    "last_updated": "2026-04-26T15:53:16.918790+00:00"
+  },
+  {
+    "user_id": "full_check",
+    "strategy_id": "benchmark_focus",
+    "pattern": {
+      "hook_type": "comparison_hook",
+      "emotion": "confidence",
+      "topic_category": "analysis"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "analysis"
+    },
+    "last_updated": "2026-04-26T15:53:16.918790+00:00"
+  },
+  {
+    "user_id": "full_check",
+    "strategy_id": "persona_focus",
+    "pattern": {
+      "hook_type": "persona_hook",
+      "emotion": "empathy",
+      "topic_category": "analysis"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "analysis"
+    },
+    "last_updated": "2026-04-26T15:53:16.918790+00:00"
+  },
+  {
+    "user_id": "u1",
+    "strategy_id": "benefit_first",
+    "pattern": {
+      "hook_type": "benefit_hook",
+      "emotion": "desire",
+      "topic_category": "conversion"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "full"
+    },
+    "last_updated": "2026-04-26T17:49:29.875484+00:00"
+  },
+  {
+    "user_id": "u1",
+    "strategy_id": "conflict_opening",
+    "pattern": {
+      "hook_type": "conflict_hook",
+      "emotion": "surprise",
+      "topic_category": "story"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "full"
+    },
+    "last_updated": "2026-04-26T17:49:29.875484+00:00"
+  },
+  {
+    "user_id": "u1",
+    "strategy_id": "question_cta",
+    "pattern": {
+      "hook_type": "question_hook",
+      "emotion": "interaction",
+      "topic_category": "community"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "full"
+    },
+    "last_updated": "2026-04-26T17:49:29.881690+00:00"
+  },
+  {
+    "user_id": "u1",
+    "strategy_id": "trend_hook",
+    "pattern": {
+      "hook_type": "trend_hook",
+      "emotion": "curiosity",
+      "topic_category": "trend"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "full"
+    },
+    "last_updated": "2026-04-26T17:49:29.881690+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "painpoint_hook",
+    "pattern": {
+      "hook_type": "painpoint_hook",
+      "emotion": "urgency",
+      "topic_category": "problem_solving"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "topic"
+    },
+    "last_updated": "2026-04-30T03:49:06.652935+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "scenario_hook",
+    "pattern": {
+      "hook_type": "scenario_hook",
+      "emotion": "identification",
+      "topic_category": "lifestyle"
+    },
+    "performance": {
+      "avg_score": 0.3902,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.48353,
+    "avg_reward": 0.3902,
+    "trials": 1,
+    "success_count": 0,
+    "failure_count": 1,
+    "metadata": {
+      "route": "topic"
+    },
+    "last_updated": "2026-04-30T03:49:41.331345+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "mutant_conflict_opening_67139",
+    "pattern": {
+      "hook_type": "benefit_hook",
+      "emotion": "trust",
+      "topic_category": "problem_solving"
+    },
+    "performance": {
+      "avg_score": 0.523113,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.503467,
+    "avg_reward": 0.523113,
+    "trials": 1,
+    "success_count": 0,
+    "failure_count": 1,
+    "metadata": {
+      "route": "content",
+      "mutation_of": "conflict_opening"
+    },
+    "last_updated": "2026-04-30T03:50:21.126562+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "mutant_conflict_opening_56922",
+    "pattern": {
+      "hook_type": "painpoint_hook",
+      "emotion": "trust",
+      "topic_category": "content"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "content",
+      "mutation_of": "conflict_opening"
+    },
+    "last_updated": "2026-05-02T18:09:22.663318+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "mutant_benefit_first_78778",
+    "pattern": {
+      "hook_type": "question_hook",
+      "emotion": "empathy",
+      "topic_category": "story"
+    },
+    "performance": {
+      "avg_score": 0.37922,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.481883,
+    "avg_reward": 0.37922,
+    "trials": 1,
+    "success_count": 0,
+    "failure_count": 1,
+    "metadata": {
+      "route": "content",
+      "mutation_of": "benefit_first"
+    },
+    "last_updated": "2026-05-02T18:15:50.431091+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "mutant_conflict_opening_54259",
+    "pattern": {
+      "hook_type": "scenario_hook",
+      "emotion": "urgency",
+      "topic_category": "community"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "content",
+      "mutation_of": "conflict_opening"
+    },
+    "last_updated": "2026-05-02T18:20:12.475125+00:00"
+  },
+  {
+    "user_id": "anonymous",
+    "strategy_id": "mutant_conflict_opening_36473",
+    "pattern": {
+      "hook_type": "scenario_hook",
+      "emotion": "empathy",
+      "topic_category": "problem_solving"
+    },
+    "performance": {
+      "avg_score": 0.0,
+      "success_rate": 0.0
+    },
+    "value_estimate": 0.5,
+    "avg_reward": 0.0,
+    "trials": 0,
+    "success_count": 0,
+    "failure_count": 0,
+    "metadata": {
+      "route": "content",
+      "mutation_of": "conflict_opening"
+    },
+    "last_updated": "2026-05-04T17:34:24.573151+00:00"
+  }
+]

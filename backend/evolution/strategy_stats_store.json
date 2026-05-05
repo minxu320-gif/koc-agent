@@ -1,0 +1,22 @@
+{
+  "anonymous": {
+    "strategy_stats": {
+      "storytelling": {
+        "success": 0,
+        "fail": 28
+      },
+      "information": {
+        "success": 0,
+        "fail": 17
+      },
+      "emotion": {
+        "success": 0,
+        "fail": 3
+      },
+      "controversy": {
+        "success": 0,
+        "fail": 2
+      }
+    }
+  }
+}
