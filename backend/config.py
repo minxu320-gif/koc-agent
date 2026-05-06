@@ -151,6 +151,9 @@ class Settings(BaseSettings):
     dashscope_api_key: str = ""
     dashscope_model: str = "qwen-turbo"
 
+    # 逗号分隔；公网部署时须包含浏览器实际打开前端的 Origin（协议+主机+端口），例如 http://82.156.5.250:3000
+    cors_allow_origins: str = ""
+
     # SSE /workflow/stream：为 True 时打印 strategy_update 各子步耗时，并在事件 data 中附带 duration_ms（仅增强字段，不替换原 schema）
     debug_workflow: bool = False
 

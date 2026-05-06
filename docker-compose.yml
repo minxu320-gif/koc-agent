@@ -64,6 +64,8 @@ services:
       REDIS_URL: redis://redis:6379/0
       PYTHONDONTWRITEBYTECODE: "1"
       PYTHONUNBUFFERED: "1"
+      # 与仓库根 .env 中 CORS_ALLOW_ORIGINS 一致（浏览器 Origin，须含协议与端口）
+      CORS_ALLOW_ORIGINS: ${CORS_ALLOW_ORIGINS:-}
     command: >
       sh -c "pip install --no-cache-dir -r requirements.txt &&
              uvicorn main:app --host 0.0.0.0 --port 8000 --reload"
@@ -95,9 +97,9 @@ services:
     volumes:
       - ./frontend:/app
     environment:
-      # 浏览器直连后端（workflow SSE / Trending Radar 等）；须与 backend ports 宿主机侧一致。next.config 已关闭 /api rewrite。
+      # 浏览器直连后端（workflow SSE / Trending Radar 等）；公网部署在根目录 .env 设 NEXT_PUBLIC_API_URL=http://公网IP:8000
       BACKEND_INTERNAL_URL: http://backend:8000
-      NEXT_PUBLIC_API_URL: http://127.0.0.1:8000
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://127.0.0.1:8000}
       NEXT_TELEMETRY_DISABLED: "1"
     command: >
       sh -c "npm install &&

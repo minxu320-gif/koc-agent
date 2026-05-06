@@ -1,3 +1,6 @@
+# Docker Compose / 部署（含公网 IP、密钥占位等）
+.env
+
 # Python
 backend/.venv/
 backend/__pycache__/
@@ -9,6 +12,7 @@ backend/.env
 frontend/node_modules/
 frontend/.next/
 frontend/out/
+frontend/.env.local
 
 # OS / IDE
 .DS_Store

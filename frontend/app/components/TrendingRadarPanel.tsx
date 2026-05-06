@@ -31,7 +31,7 @@ const RADAR_URL = `${API_BASE}/api/v1/trending/radar`;
 function formatFetchError(e: unknown): string {
   if (e instanceof TypeError && /fetch|network|failed/i.test(String(e.message))) {
     return (
-      `无法连接后端 ${API_BASE}。请确认后端已启动且 NEXT_PUBLIC_API_URL 与浏览器可达地址一致（Docker 宿主机访问常用 http://127.0.0.1:8000）。`
+      `无法连接后端 ${API_BASE}。请确认：① 后端已启动且安全组/防火墙放行 8000；② NEXT_PUBLIC_API_URL 须为「用户浏览器能访问的地址」（公网部署用 http://公网IP:8000 或域名，勿用 127.0.0.1——在访客电脑上 127.0.0.1 指向访客本机）。`
     );
   }
   return e instanceof Error ? e.message : "请求失败";

@@ -19,6 +19,13 @@ from services.db import close_db, init_db, is_schema_initialized, ping_db
 from services.redis_client import close_redis, get_redis, init_redis, ping_redis
 from utils.db_health import wait_for_postgres_ready, wait_for_redis_ready
 
+
+def _cors_explicit_origins() -> list[str]:
+    raw = (settings.cors_allow_origins or "").strip()
+    if not raw:
+        return []
+    return [p.strip() for p in raw.split(",") if p.strip()]
+
 logging.basicConfig(
     level=logging.INFO,
     format="%(levelname)s [%(name)s] %(message)s",
@@ -73,7 +80,7 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[],
+    allow_origins=_cors_explicit_origins(),
     allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$",
     allow_credentials=True,
     allow_methods=["*"],
